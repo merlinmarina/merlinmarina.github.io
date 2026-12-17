@@ -1,7 +1,392 @@
 {
- "updated": "2026-12-17T09:42:16.336Z",
+ "updated": "2026-12-17T09:43:44.136Z",
  "source": "shop admin",
  "products": [
+  {
+   "id": "v20",
+   "name": "3-in-1 Medicine for Flowerhorn (set of 3) – Set of 3 x 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "",
+   "description": "3-in-1 Medicine for Flowerhorn (set of 3)",
+   "price": 270,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcx895ut2kk.jpg",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcx895ut2kk.jpg"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v23",
+   "name": "Aquadene Stress Shield Special – 100ml",
+   "category": "Aquatic Remedies",
+   "brand": "Jainsons",
+   "description": "Aquadene Stress Shield Special",
+   "price": 280,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcybgmdsmux.jpg",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcybgmdsmux.jpg"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v213",
+   "name": "Aquadene Stress Shield Special – 50ml",
+   "category": "Aquatic Remedies",
+   "brand": "Jainsons",
+   "description": "Aquadene Stress Shield Special",
+   "price": 180,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcybgmdsmux.jpg",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcybgmdsmux.jpg"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v29",
+   "name": "Aquaria Clear – 120ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Aquaria Clear (Pure aqua water)",
+   "price": 130,
+   "originalPrice": 220,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p18.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p18.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v4",
+   "name": "Bactonil-FW – 120ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Bactonil-FW",
+   "price": 180,
+   "originalPrice": 220,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p13.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p13.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v3",
+   "name": "Bactonil-FW – 60ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Bactonil-FW",
+   "price": 120,
+   "originalPrice": 150,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p13.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p13.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v31",
+   "name": "Betta Cure Twin Pack – 2 x 10ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Betta Cure Twin Pack",
+   "price": 50,
+   "originalPrice": 100,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p21.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p21.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v14",
+   "name": "Dr. Ocean Anti-Chlorine – 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "Dr. Ocean",
+   "description": "Dr. Ocean Anti-Chlorine",
+   "price": 50,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p1.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p1.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v17",
+   "name": "Dr. Ocean Anti-Ich – 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "Dr. Ocean",
+   "description": "Dr. Ocean Anti-Ich",
+   "price": 50,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p4.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p4.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v27",
+   "name": "General Cure (Anti White Spot / Ich) – 60ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "General Cure (Anti White Spot / Ich)",
+   "price": 120,
+   "originalPrice": 220,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p16.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p16.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v22",
+   "name": "Hana Aqua Cure Anti-Chlorine – 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "Hana",
+   "description": "Hana Aqua Cure Anti-Chlorine",
+   "price": 50,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p9.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p9.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v21",
+   "name": "Hana Aqua Cure Anti-Ich – 50ml",
+   "category": "Aquatic Remedies",
+   "brand": "Hana",
+   "description": "Hana Aqua Cure Anti-Ich",
+   "price": 70,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p8.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p8.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v32",
+   "name": "Hana Aqua Cure General Aid",
+   "category": "Aquatic Remedies",
+   "brand": "Hana",
+   "description": "Hana Aqua Cure General Aid",
+   "price": 50,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p22.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p22.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v26",
+   "name": "Hashima Anti-Fungus – 50ml",
+   "category": "Aquatic Remedies",
+   "brand": "Hashima",
+   "description": "Hashima Anti-Fungus",
+   "price": 100,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p15.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p15.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v28",
+   "name": "Microlife S2 – 50ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Microlife S2",
+   "price": 150,
+   "originalPrice": 180,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcybvwd6qfu.jpg",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcybvwd6qfu.jpg"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v19",
+   "name": "Mithran Tank Cleaner – 100ml",
+   "category": "Aquatic Remedies",
+   "brand": "Mithran",
+   "description": "Tank cleaner",
+   "price": 50,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p6.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p6.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v15",
+   "name": "Mr. Green Anti White Spots – 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "Mr. Green",
+   "description": "Mr. Green Anti White Spots",
+   "price": 50,
+   "originalPrice": 60,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p2.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p2.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v18",
+   "name": "Mr. White Anti-Parasite – 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "Mr. White",
+   "description": "Mr. White Anti-Parasite",
+   "price": 50,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p5.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p5.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v16",
+   "name": "Mr. Yellow Anti-Septic – 30ml",
+   "category": "Aquatic Remedies",
+   "brand": "Mr. Yellow",
+   "description": "Mr. Yellow Anti-Septic",
+   "price": 50,
+   "originalPrice": 100,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcydrlkjuch.jpg",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/umxcydrlkjuch.jpg"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v2",
+   "name": "Paracidol-FW – 120ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Paracidol-FW",
+   "price": 180,
+   "originalPrice": 200,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p11.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p11.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v1",
+   "name": "Paracidol-FW – 60ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Paracidol-FW",
+   "price": 120,
+   "originalPrice": 150,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p11.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p11.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
+  {
+   "id": "v24",
+   "name": "Worm-Out Fish Deworming Formula – 60ml",
+   "category": "Aquatic Remedies",
+   "brand": "Aquatic Remedies",
+   "description": "Worm-Out Fish Deworming Formula",
+   "price": 280,
+   "originalPrice": 420,
+   "currency": "INR",
+   "image": "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p12.webp",
+   "images": [
+    "https://ilhvyznfryxfxbtnifmo.supabase.co/storage/v1/object/public/product-photos/products/p12.webp"
+   ],
+   "active": true,
+   "stock": "in",
+   "quantity": 0,
+   "shippingNote": ""
+  },
   {
    "id": "v80",
    "name": "Amber Flowerhorn – 100g",
