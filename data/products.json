@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:39:09.809Z",
+ "updated": "2026-12-17T09:42:16.336Z",
  "source": "shop admin",
  "products": [
   {
@@ -335,21 +335,6 @@
    ],
    "active": true,
    "stock": "in",
-   "quantity": 0,
-   "shippingNote": ""
-  },
-  {
-   "id": "v67",
-   "name": "Hana Micro Pellet – 100ml",
-   "category": "Fish Food",
-   "brand": "Hana",
-   "description": "",
-   "price": 100,
-   "currency": "INR",
-   "image": "",
-   "images": [],
-   "active": true,
-   "stock": "out",
    "quantity": 0,
    "shippingNote": ""
   },

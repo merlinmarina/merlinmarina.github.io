@@ -4,7 +4,7 @@
 //
 //   node scripts/sync_from_admin.mjs          (needs Node 20+ and `npm i --no-save sharp`)
 //
-// Writes, only when something changed:
+// Only items in stock are shown. Writes, only when something changed:
 //   data/products.json   – read by products.html
 //   whatsapp_feed.csv    – read daily by Meta Commerce Manager (WhatsApp catalog)
 //   whatsapp/img/*.jpg   – JPEG copies of the photos for Meta
@@ -46,7 +46,8 @@ const items = [
     price: num(o.price), was: num(o.value) > num(o.price) ? num(o.value) : null,
     in_stock: o.in_stock, photo: o.photo_path || "",
   })),
-].sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
+].filter(i => i.in_stock)   // out of stock (packs: not enough to make one) = not shown anywhere
+ .sort((a, b) => a.category.localeCompare(b.category) || a.name.localeCompare(b.name));
 
 const products = items.map(i => ({
   id: i.id, name: i.name, category: i.category, brand: i.brand, description: i.description,
@@ -98,5 +99,5 @@ const FIELDS = ["id", "title", "description", "availability", "condition", "pric
 const esc = v => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
 fs.writeFileSync(path.join(ROOT, "whatsapp_feed.csv"), [FIELDS.join(","), ...feed.map(r => FIELDS.map(k => esc(r[k] ?? "")).join(","))].join("\n") + "\n");
 
-console.log(`website: ${products.length} items (${sizes.length} sizes, ${packs.length} packs)${websiteChanged ? ", updated" : ", no change"}`);
+console.log(`website: ${products.length} items in stock (of ${sizes.length} sizes, ${packs.length} packs online)${websiteChanged ? ", updated" : ", no change"}`);
 console.log(`WhatsApp: ${feed.length} items, ${items.length - feed.length} without a photo left out`);
