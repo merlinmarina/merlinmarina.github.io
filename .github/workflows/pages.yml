@@ -1,27 +1,62 @@
-name: Deploy to GitHub Pages
+# Publishes the website. Before each publish, the product list and the WhatsApp
+# catalog feed are refreshed from the shop admin (scripts/sync_from_admin.mjs).
+# Runs on every push, every 30 minutes (to pick up price / stock changes made in
+# the admin), and from the Actions tab ("Run workflow").
+name: Sync from shop admin and deploy
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Refresh products and WhatsApp feed from the shop admin
+        run: |
+          npm install --no-save --no-package-lock sharp@0.34
+          node scripts/sync_from_admin.mjs
+          rm -rf node_modules   # not part of the website
+      - name: Save the changes
+        id: commit
+        run: |
+          git config user.name "merlinmarina-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/products.json whatsapp_feed.csv whatsapp/img
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -q -m "Catalog from shop admin"
+            git push -q
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Upload pages artifact
+        if: github.event_name != 'schedule' || steps.commit.outputs.changed == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: './'
 
   deploy:
     needs: build
+    if: github.event_name != 'schedule' || needs.build.outputs.changed == 'true'
     runs-on: ubuntu-latest
     environment:
       name: github-pages

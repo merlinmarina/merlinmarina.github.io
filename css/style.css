@@ -698,6 +698,8 @@ body.cart-open { overflow: hidden; } body.cart-open .cart-backdrop { opacity: 1;
   font-size: 0.85rem;
   color: rgba(255,255,255,0.5);
 }
+.footer-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.footer-bottom a:hover { color: #fff; }
 
 /* Mobile Nav */
 @media (max-width: 1024px) {
