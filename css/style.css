@@ -772,3 +772,6 @@ body.cart-open { overflow: hidden; } body.cart-open .cart-backdrop { opacity: 1;
   .service-card { padding: 24px 16px; }
   .contact-item { padding: 20px; }
 }
+.cart-min { margin: 0 0 12px; padding: 10px 12px; border-radius: 10px; background: #fff6e5; color: #7a4b00; font-size: .82rem; line-height: 1.45; }
+.cart-min[hidden] { display: none; }
+.cart-checkout:disabled { opacity: .5; cursor: not-allowed; filter: grayscale(.4); }

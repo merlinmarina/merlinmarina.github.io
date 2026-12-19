@@ -3,6 +3,7 @@
   'use strict';
   var KEY = 'merlin-marina-cart';
   var WHATSAPP = '917338963335';
+  var MIN_ORDER = 300;   // smallest order we accept online (₹)
   var items = [];
   try { items = JSON.parse(localStorage.getItem(KEY) || '[]'); } catch (e) { items = []; }
 
@@ -14,6 +15,12 @@
   function render() {
     document.querySelectorAll('[data-cart-count]').forEach(function (el) { el.textContent = count(); });
     document.querySelectorAll('[data-cart-total]').forEach(function (el) { el.textContent = money(total()); });
+    var short = MIN_ORDER - total();
+    document.querySelectorAll('[data-cart-min]').forEach(function (el) {
+      el.hidden = !items.length || short <= 0;
+      el.innerHTML = '<i class="fas fa-circle-info"></i> Minimum order is <b>' + money(MIN_ORDER) + '</b>. Add <b>' + money(short) + '</b> more to place your order.';
+    });
+    document.querySelectorAll('[data-cart-checkout]').forEach(function (el) { el.disabled = !items.length || short > 0; });
     document.querySelectorAll('[data-cart-items]').forEach(function (container) {
       if (!items.length) { container.innerHTML = '<div class="cart-empty"><i class="fas fa-fish"></i><strong>Your bag is empty</strong><p>Add products from our collection to begin.</p></div>'; return; }
       container.innerHTML = items.map(function (item) {
@@ -37,7 +44,7 @@
     var remove = e.target.closest('[data-cart-remove]');
     if (remove) { items = items.filter(function (x) { return String(x.id) !== String(remove.dataset.cartId); }); save(); }
     if (e.target.closest('[data-cart-checkout]')) {
-      if (!items.length) return;
+      if (!items.length || total() < MIN_ORDER) { render(); return; }
       var lines = items.map(function (item) { return '• ' + item.name + ' × ' + item.quantity + ' — ' + money(item.price * item.quantity); });
       var message = 'Hi Merlin Marina! I would like to place this order:%0A%0A' + encodeURIComponent(lines.join('\n')) + '%0A%0ASubtotal: ' + encodeURIComponent(money(total())) + '%0A%0APlease confirm availability and delivery details.';
       window.open('https://wa.me/' + WHATSAPP + '?text=' + message, '_blank', 'noopener');
