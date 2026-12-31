@@ -800,3 +800,11 @@ body.cart-open { overflow: hidden; } body.cart-open .cart-backdrop { opacity: 1;
   .setup-form { grid-template-columns: 1fr; padding: 22px 18px; gap: 18px; }
   .setup-send { width: 100%; }
 }
+
+/* Privacy page */
+.legal { padding-top: 140px; min-height: 60vh; }
+.legal .container { max-width: 720px; }
+.legal h1 { font-size: 2rem; font-weight: 800; margin-bottom: 18px; }
+.legal p { margin-bottom: 16px; color: var(--text-light); }
+.legal p a { color: var(--accent-dark); text-decoration: underline; }
+.legal .legal-date { font-size: .85rem; }

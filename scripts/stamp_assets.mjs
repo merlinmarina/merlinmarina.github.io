@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import { createHash } from "node:crypto";
 process.chdir(new URL("..", import.meta.url).pathname);
-for (const page of ["index.html", "products.html"]) {
+for (const page of ["index.html", "products.html", "privacy.html"]) {
   const old = fs.readFileSync(page, "utf8");
   const html = old.replace(/((?:href|src)=")((?:css|js)\/[^"?]+)(?:\?v=\w+)?"/g, (_, a, f) =>
     `${a}${f}?v=${createHash("sha256").update(fs.readFileSync(f)).digest("hex").slice(0, 8)}"`);
