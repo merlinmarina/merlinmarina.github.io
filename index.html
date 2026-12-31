@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/style.css?v=dbb77b81" />
   <link rel="icon" type="image/png" href="assets/p1_9.png" />
 </head>
 <body>
@@ -38,7 +38,6 @@
         <a href="#about">About</a>
         <a href="products.html">Products</a>
         <a href="#services">Services</a>
-        <a href="#tank-setup">Tank Setup</a>
         <a href="#contact">Contact Us</a>
       </nav>
       <button class="cart-trigger" type="button" data-cart-open aria-label="Open shopping bag">
@@ -176,60 +175,57 @@
           <h3>Commercial Places</h3>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- Tank setup enquiry: opens WhatsApp with the details filled in (js/setup-form.js) -->
-  <section class="section" id="tank-setup">
-    <div class="container setup-wrap">
-      <div class="section-header">
-        <span class="section-label">Tank Setup</span>
-        <h2>Want a tank at your place?</h2>
-        <p class="section-sub">Tell us about your office, home or shop. Your details open in WhatsApp, ready to send to us.</p>
+      <!-- Tank setup enquiry: opens WhatsApp with the details filled in (js/setup-form.js) -->
+      <div class="setup-panel" id="tank-setup">
+        <div class="setup-head">
+          <h3>Want a tank at your place?</h3>
+          <p>Fill this in and your details open in WhatsApp, ready to send to us.</p>
+        </div>
+        <form class="setup-form" id="setupForm" novalidate>
+          <div class="setup-field">
+            <label for="setupName">Your name</label>
+            <input id="setupName" name="name" type="text" autocomplete="name" maxlength="60" required data-missing="Enter your name" aria-describedby="setupNameErr" />
+            <small class="setup-err" id="setupNameErr" hidden></small>
+          </div>
+          <div class="setup-field">
+            <label for="setupPlace">Where is the tank for?</label>
+            <select id="setupPlace" name="place" required data-missing="Choose a place" aria-describedby="setupPlaceErr">
+              <option value="">Choose one</option>
+              <option>Office</option>
+              <option>Home / Apartment</option>
+              <option>Community villa</option>
+              <option>Restaurant</option>
+              <option>Hotel</option>
+              <option>Shop / Commercial place</option>
+              <option>Other</option>
+            </select>
+            <small class="setup-err" id="setupPlaceErr" hidden></small>
+          </div>
+          <div class="setup-field">
+            <label for="setupArea">Area / locality</label>
+            <input id="setupArea" name="area" type="text" maxlength="80" placeholder="e.g. Chromepet" required data-missing="Enter your area" aria-describedby="setupAreaErr" />
+            <small class="setup-err" id="setupAreaErr" hidden></small>
+          </div>
+          <div class="setup-field">
+            <label for="setupSize">Tank size</label>
+            <select id="setupSize" name="size">
+              <option>Not sure yet</option>
+              <option>Up to 2 feet</option>
+              <option>3 to 4 feet</option>
+              <option>5 feet or more</option>
+            </select>
+          </div>
+          <div class="setup-field setup-wide">
+            <label for="setupNotes">Anything else? <span>(optional)</span></label>
+            <textarea id="setupNotes" name="notes" rows="3" maxlength="500" placeholder="Budget, type of fish, when you need it"></textarea>
+          </div>
+          <div class="setup-wide">
+            <button type="submit" class="btn btn-whatsapp setup-send"><i class="fab fa-whatsapp"></i> Send on WhatsApp</button>
+            <p class="setup-done" id="setupDone" role="status" hidden>Press send in WhatsApp to reach us. WhatsApp didn’t open? <a id="setupLink" href="https://wa.me/917338963335" target="_blank" rel="noopener">Open it here</a>.</p>
+          </div>
+        </form>
       </div>
-      <form class="setup-form" id="setupForm" novalidate>
-        <div class="setup-field">
-          <label for="setupName">Your name</label>
-          <input id="setupName" name="name" type="text" autocomplete="name" maxlength="60" required data-missing="Enter your name" aria-describedby="setupNameErr" />
-          <small class="setup-err" id="setupNameErr" hidden></small>
-        </div>
-        <div class="setup-field">
-          <label for="setupPlace">Where is the tank for?</label>
-          <select id="setupPlace" name="place" required data-missing="Choose a place" aria-describedby="setupPlaceErr">
-            <option value="">Choose one</option>
-            <option>Office</option>
-            <option>Home / Apartment</option>
-            <option>Community villa</option>
-            <option>Restaurant</option>
-            <option>Hotel</option>
-            <option>Shop / Commercial place</option>
-            <option>Other</option>
-          </select>
-          <small class="setup-err" id="setupPlaceErr" hidden></small>
-        </div>
-        <div class="setup-field">
-          <label for="setupArea">Area / locality</label>
-          <input id="setupArea" name="area" type="text" maxlength="80" placeholder="e.g. Chromepet" required data-missing="Enter your area" aria-describedby="setupAreaErr" />
-          <small class="setup-err" id="setupAreaErr" hidden></small>
-        </div>
-        <div class="setup-field">
-          <label for="setupSize">Tank size</label>
-          <select id="setupSize" name="size">
-            <option>Not sure yet</option>
-            <option>Up to 2 feet</option>
-            <option>3 to 4 feet</option>
-            <option>5 feet or more</option>
-          </select>
-        </div>
-        <div class="setup-field setup-wide">
-          <label for="setupNotes">Anything else? <span>(optional)</span></label>
-          <textarea id="setupNotes" name="notes" rows="3" maxlength="500" placeholder="Budget, type of fish, when you need it"></textarea>
-        </div>
-        <div class="setup-wide">
-          <button type="submit" class="btn btn-whatsapp setup-send"><i class="fab fa-whatsapp"></i> Send on WhatsApp</button>
-          <p class="setup-done" id="setupDone" role="status" hidden>Press send in WhatsApp to reach us. WhatsApp didn’t open? <a id="setupLink" href="https://wa.me/917338963335" target="_blank" rel="noopener">Open it here</a>.</p>
-        </div>
-      </form>
     </div>
   </section>
 
@@ -292,7 +288,6 @@
         <a href="#about">About</a>
         <a href="#products">Products</a>
         <a href="#services">Services</a>
-        <a href="#tank-setup">Tank Setup</a>
         <a href="#contact">Contact Us</a>
       </div>
       <div class="footer-contact">
@@ -316,8 +311,8 @@
     <div class="cart-drawer-foot"><p class="cart-min" data-cart-min hidden></p><div class="cart-total"><span>Subtotal</span><strong data-cart-total>₹0</strong></div><button type="button" class="btn btn-whatsapp cart-checkout" data-cart-checkout><i class="fab fa-whatsapp"></i> Send order on WhatsApp</button><small>We’ll confirm stock, delivery and payment details with you on WhatsApp.</small></div>
   </aside>
 
-  <script src="js/main.js"></script>
-  <script src="js/cart.js"></script>
-  <script src="js/setup-form.js"></script>
+  <script src="js/main.js?v=0fa79f99"></script>
+  <script src="js/cart.js?v=a7361343"></script>
+  <script src="js/setup-form.js?v=e7075e3a"></script>
 </body>
 </html>
